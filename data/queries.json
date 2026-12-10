@@ -1,0 +1,138 @@
+[
+ {
+  "query": "Wi-Fi drops with code NET-702",
+  "embedding": [
+   0.992,
+   -0.006,
+   -0.036,
+   0.039,
+   0.049,
+   -0.017,
+   -0.003,
+   0.012
+  ],
+  "relevant": [
+   "kb01",
+   "kb02"
+  ]
+ },
+ {
+  "query": "printer error ERR-4410",
+  "embedding": [
+   0.004,
+   1.036,
+   -0.002,
+   -0.042,
+   0.013,
+   -0.048,
+   0.028,
+   -0.027
+  ],
+  "relevant": [
+   "kb07",
+   "kb08"
+  ]
+ },
+ {
+  "query": "Outlook mailbox quota 50GB",
+  "embedding": [
+   0.001,
+   0.046,
+   0.953,
+   -0.027,
+   -0.0,
+   -0.035,
+   0.014,
+   0.011
+  ],
+  "relevant": [
+   "kb13",
+   "kb14"
+  ]
+ },
+ {
+  "query": "locked out after SSPR enrolment",
+  "embedding": [
+   -0.034,
+   0.014,
+   0.006,
+   1.005,
+   0.048,
+   -0.012,
+   -0.015,
+   0.0
+  ],
+  "relevant": [
+   "kb19",
+   "kb20"
+  ]
+ },
+ {
+  "query": "Zenbook X13 battery swelling",
+  "embedding": [
+   -0.039,
+   0.004,
+   0.008,
+   0.012,
+   0.95,
+   -0.023,
+   0.043,
+   0.01
+  ],
+  "relevant": [
+   "kb25",
+   "kb26"
+  ]
+ },
+ {
+  "query": "GlobalProtect portal unreachable",
+  "embedding": [
+   -0.017,
+   0.001,
+   -0.007,
+   0.019,
+   0.047,
+   1.021,
+   -0.044,
+   -0.003
+  ],
+  "relevant": [
+   "kb31",
+   "kb32"
+  ]
+ },
+ {
+  "query": "install Tableau 2026.1",
+  "embedding": [
+   -0.037,
+   0.038,
+   0.029,
+   0.039,
+   0.05,
+   -0.02,
+   0.988,
+   -0.012
+  ],
+  "relevant": [
+   "kb37",
+   "kb38"
+  ]
+ },
+ {
+  "query": "eSIM transfer to new iPhone",
+  "embedding": [
+   -0.001,
+   0.022,
+   0.002,
+   -0.01,
+   0.007,
+   0.014,
+   -0.035,
+   1.04
+  ],
+  "relevant": [
+   "kb43",
+   "kb44"
+  ]
+ }
+]

@@ -1,0 +1,676 @@
+{
+ "documents": [
+  {
+   "id": "kb01",
+   "text": "Error codes NET-701, NET-702 and NET-703 are listed by the access point firmware.",
+   "embedding": [
+    0.425,
+    0.289,
+    0.387,
+    0.405,
+    0.32,
+    0.326,
+    0.357,
+    0.325
+   ]
+  },
+  {
+   "id": "kb02",
+   "text": "If your wireless connection keeps disconnecting, forget the network and join it again.",
+   "embedding": [
+    1.034,
+    -0.046,
+    0.02,
+    0.025,
+    0.003,
+    -0.037,
+    -0.031,
+    0.018
+   ]
+  },
+  {
+   "id": "kb03",
+   "text": "Office wireless covers every floor except the basement.",
+   "embedding": [
+    1.249,
+    0.422,
+    -0.025,
+    -0.039,
+    -0.163,
+    0.021,
+    0.221,
+    0.229
+   ]
+  },
+  {
+   "id": "kb04",
+   "text": "Guests join the visitor wireless with a daily code.",
+   "embedding": [
+    0.925,
+    0.43,
+    0.151,
+    -0.105,
+    0.03,
+    0.161,
+    0.091,
+    -0.035
+   ]
+  },
+  {
+   "id": "kb05",
+   "text": "Wired ports are on each desk for steady connections.",
+   "embedding": [
+    1.124,
+    0.265,
+    -0.248,
+    -0.213,
+    -0.228,
+    -0.121,
+    0.213,
+    0.031
+   ]
+  },
+  {
+   "id": "kb06",
+   "text": "Wi-Fi passwords change every quarter.",
+   "embedding": [
+    1.272,
+    -0.297,
+    0.139,
+    0.64,
+    0.193,
+    0.185,
+    0.125,
+    0.261
+   ]
+  },
+  {
+   "id": "kb07",
+   "text": "ERR-4410, ERR-2201 and ERR-3000 appear in the fault table for device firmware.",
+   "embedding": [
+    0.362,
+    0.398,
+    0.313,
+    0.288,
+    0.447,
+    0.353,
+    0.3,
+    0.343
+   ]
+  },
+  {
+   "id": "kb08",
+   "text": "When the print device reports the fuser is overheating, switch it off for 30 minutes.",
+   "embedding": [
+    -0.02,
+    0.945,
+    -0.048,
+    0.01,
+    -0.011,
+    0.04,
+    -0.046,
+    -0.028
+   ]
+  },
+  {
+   "id": "kb09",
+   "text": "Toner cartridges are ordered through the supplies portal.",
+   "embedding": [
+    -0.029,
+    0.834,
+    0.483,
+    -0.081,
+    -0.099,
+    0.197,
+    0.003,
+    -0.228
+   ]
+  },
+  {
+   "id": "kb10",
+   "text": "Paper jams usually start in tray two.",
+   "embedding": [
+    -0.067,
+    1.184,
+    0.333,
+    -0.137,
+    0.025,
+    0.097,
+    0.108,
+    -0.005
+   ]
+  },
+  {
+   "id": "kb11",
+   "text": "Scan to email sends pages straight to your inbox.",
+   "embedding": [
+    -0.012,
+    1.122,
+    0.396,
+    -0.144,
+    -0.25,
+    -0.033,
+    -0.068,
+    -0.111
+   ]
+  },
+  {
+   "id": "kb12",
+   "text": "Add a printer on a Mac from System Settings.",
+   "embedding": [
+    0.296,
+    1.127,
+    -0.162,
+    -0.126,
+    0.622,
+    -0.191,
+    -0.28,
+    -0.007
+   ]
+  },
+  {
+   "id": "kb13",
+   "text": "Licence tiers: E1 gives 50GB storage, E3 gives 100GB storage.",
+   "embedding": [
+    0.252,
+    0.272,
+    0.442,
+    0.319,
+    0.399,
+    0.28,
+    0.431,
+    0.259
+   ]
+  },
+  {
+   "id": "kb14",
+   "text": "If your inbox is full, archive old messages so new mail can arrive.",
+   "embedding": [
+    0.054,
+    0.034,
+    1.026,
+    -0.027,
+    -0.007,
+    0.05,
+    -0.052,
+    -0.035
+   ]
+  },
+  {
+   "id": "kb15",
+   "text": "Shared inboxes are requested by team leads.",
+   "embedding": [
+    0.113,
+    0.121,
+    1.138,
+    0.158,
+    -0.035,
+    -0.131,
+    -0.139,
+    -0.171
+   ]
+  },
+  {
+   "id": "kb16",
+   "text": "Out-of-office replies are set in the web client.",
+   "embedding": [
+    -0.036,
+    -0.138,
+    1.16,
+    0.294,
+    0.158,
+    -0.161,
+    0.103,
+    0.243
+   ]
+  },
+  {
+   "id": "kb17",
+   "text": "Phishing messages should be reported with the button.",
+   "embedding": [
+    -0.06,
+    -0.038,
+    0.912,
+    0.582,
+    0.145,
+    0.086,
+    -0.063,
+    0.231
+   ]
+  },
+  {
+   "id": "kb18",
+   "text": "Outlook rules sort incoming mail into folders.",
+   "embedding": [
+    -0.103,
+    0.186,
+    1.173,
+    -0.182,
+    0.014,
+    0.451,
+    0.209,
+    -0.274
+   ]
+  },
+  {
+   "id": "kb19",
+   "text": "SSPR enrolment is mandatory for every staff identity since March.",
+   "embedding": [
+    0.279,
+    0.324,
+    0.432,
+    0.449,
+    0.293,
+    0.412,
+    0.363,
+    0.26
+   ]
+  },
+  {
+   "id": "kb20",
+   "text": "If you can't sign in after too many attempts, wait 15 minutes or ask the service desk to unlock you.",
+   "embedding": [
+    -0.024,
+    -0.068,
+    -0.004,
+    0.944,
+    -0.037,
+    0.03,
+    0.007,
+    -0.053
+   ]
+  },
+  {
+   "id": "kb21",
+   "text": "Passwords need 14 characters and no names.",
+   "embedding": [
+    -0.085,
+    -0.203,
+    -0.062,
+    0.868,
+    0.52,
+    -0.057,
+    0.137,
+    -0.031
+   ]
+  },
+  {
+   "id": "kb22",
+   "text": "Two-factor prompts appear on the authenticator app.",
+   "embedding": [
+    -0.181,
+    -0.203,
+    0.143,
+    0.814,
+    0.226,
+    0.04,
+    -0.122,
+    -0.066
+   ]
+  },
+  {
+   "id": "kb23",
+   "text": "New starters get credentials on their first morning.",
+   "embedding": [
+    0.034,
+    -0.064,
+    0.044,
+    1.228,
+    0.415,
+    0.168,
+    0.112,
+    -0.074
+   ]
+  },
+  {
+   "id": "kb24",
+   "text": "Locked screen savers start after five idle minutes.",
+   "embedding": [
+    0.063,
+    -0.2,
+    -0.299,
+    0.823,
+    -0.268,
+    -0.215,
+    0.763,
+    0.13
+   ]
+  },
+  {
+   "id": "kb25",
+   "text": "Supported models: Zenbook X13, Latitude 7440 and ThinkPad T14.",
+   "embedding": [
+    0.298,
+    0.412,
+    0.339,
+    0.377,
+    0.444,
+    0.388,
+    0.278,
+    0.28
+   ]
+  },
+  {
+   "id": "kb26",
+   "text": "If a laptop case bulges or the trackpad lifts, stop using it and bring it to the hardware bench.",
+   "embedding": [
+    -0.013,
+    -0.032,
+    -0.035,
+    0.023,
+    1.046,
+    0.022,
+    0.022,
+    -0.066
+   ]
+  },
+  {
+   "id": "kb27",
+   "text": "Docking stations charge laptops over USB-C.",
+   "embedding": [
+    0.114,
+    0.227,
+    -0.196,
+    0.185,
+    0.968,
+    0.342,
+    -0.168,
+    -0.243
+   ]
+  },
+  {
+   "id": "kb28",
+   "text": "Loan laptops are booked for up to two weeks.",
+   "embedding": [
+    0.236,
+    -0.005,
+    -0.226,
+    0.244,
+    0.974,
+    0.418,
+    -0.211,
+    0.004
+   ]
+  },
+  {
+   "id": "kb29",
+   "text": "Keyboards and mice are replaced at the hardware bench.",
+   "embedding": [
+    -0.101,
+    0.133,
+    -0.248,
+    -0.053,
+    1.19,
+    0.196,
+    -0.027,
+    0.207
+   ]
+  },
+  {
+   "id": "kb30",
+   "text": "Battery health reports are in the device portal.",
+   "embedding": [
+    -0.155,
+    -0.223,
+    0.277,
+    -0.134,
+    0.954,
+    -0.239,
+    0.238,
+    0.527
+   ]
+  },
+  {
+   "id": "kb31",
+   "text": "GlobalProtect is the client name; the portal address is gp.example.internal.",
+   "embedding": [
+    0.398,
+    0.377,
+    0.282,
+    0.269,
+    0.392,
+    0.337,
+    0.364,
+    0.438
+   ]
+  },
+  {
+   "id": "kb32",
+   "text": "If you can't connect to the remote access service from home, restart your router and try the backup gateway.",
+   "embedding": [
+    0.019,
+    0.012,
+    -0.069,
+    0.039,
+    -0.052,
+    1.055,
+    -0.011,
+    0.048
+   ]
+  },
+  {
+   "id": "kb33",
+   "text": "Remote access is needed for the finance systems.",
+   "embedding": [
+    -0.018,
+    0.191,
+    -0.109,
+    0.122,
+    -0.19,
+    1.012,
+    0.209,
+    -0.045
+   ]
+  },
+  {
+   "id": "kb34",
+   "text": "Split tunnelling sends video calls outside the tunnel.",
+   "embedding": [
+    0.247,
+    -0.231,
+    0.145,
+    0.093,
+    0.097,
+    0.816,
+    0.165,
+    -0.131
+   ]
+  },
+  {
+   "id": "kb35",
+   "text": "Travelling abroad needs a remote access exception.",
+   "embedding": [
+    -0.104,
+    -0.225,
+    0.151,
+    -0.179,
+    0.086,
+    0.82,
+    0.409,
+    0.002
+   ]
+  },
+  {
+   "id": "kb36",
+   "text": "The portal for expenses moved to the new intranet.",
+   "embedding": [
+    0.439,
+    0.202,
+    0.143,
+    0.19,
+    -0.061,
+    1.039,
+    -0.037,
+    -0.143
+   ]
+  },
+  {
+   "id": "kb37",
+   "text": "Approved versions: Tableau 2026.1, Python 3.13, Node 24.",
+   "embedding": [
+    0.343,
+    0.352,
+    0.395,
+    0.449,
+    0.41,
+    0.398,
+    0.323,
+    0.438
+   ]
+  },
+  {
+   "id": "kb38",
+   "text": "Business intelligence and dashboard tools are requested from the self-service catalogue.",
+   "embedding": [
+    -0.029,
+    0.026,
+    -0.005,
+    -0.056,
+    0.011,
+    -0.048,
+    1.033,
+    -0.056
+   ]
+  },
+  {
+   "id": "kb39",
+   "text": "Admin rights are granted for one hour at a time.",
+   "embedding": [
+    0.058,
+    -0.203,
+    0.183,
+    -0.073,
+    0.04,
+    -0.144,
+    1.204,
+    0.569
+   ]
+  },
+  {
+   "id": "kb40",
+   "text": "Unlicensed software is removed by the weekly scan.",
+   "embedding": [
+    0.217,
+    0.209,
+    -0.149,
+    -0.023,
+    -0.056,
+    0.208,
+    1.028,
+    0.529
+   ]
+  },
+  {
+   "id": "kb41",
+   "text": "Updates install overnight on managed machines.",
+   "embedding": [
+    -0.023,
+    0.249,
+    0.224,
+    -0.148,
+    0.223,
+    -0.07,
+    1.209,
+    0.606
+   ]
+  },
+  {
+   "id": "kb42",
+   "text": "Install fonts from the brand team's shared drive.",
+   "embedding": [
+    -0.122,
+    0.448,
+    -0.147,
+    0.155,
+    -0.292,
+    0.033,
+    0.735,
+    0.275
+   ]
+  },
+  {
+   "id": "kb43",
+   "text": "eSIM, iPhone 16 and Pixel 9 are on the supported list.",
+   "embedding": [
+    0.293,
+    0.253,
+    0.447,
+    0.274,
+    0.278,
+    0.427,
+    0.358,
+    0.356
+   ]
+  },
+  {
+   "id": "kb44",
+   "text": "Moving your work number to a new mobile handset needs a QR code from the telecoms team.",
+   "embedding": [
+    0.036,
+    0.002,
+    0.019,
+    0.028,
+    -0.059,
+    0.032,
+    0.041,
+    1.014
+   ]
+  },
+  {
+   "id": "kb45",
+   "text": "Company mobiles are enrolled in device management.",
+   "embedding": [
+    0.462,
+    -0.177,
+    0.172,
+    -0.017,
+    0.21,
+    0.114,
+    0.006,
+    0.927
+   ]
+  },
+  {
+   "id": "kb46",
+   "text": "Lost handsets should be reported within one hour.",
+   "embedding": [
+    0.474,
+    0.091,
+    -0.014,
+    0.081,
+    -0.102,
+    0.138,
+    -0.014,
+    1.21
+   ]
+  },
+  {
+   "id": "kb47",
+   "text": "Mobile data abroad is capped at 5GB a month.",
+   "embedding": [
+    0.626,
+    0.08,
+    0.132,
+    -0.017,
+    -0.083,
+    0.155,
+    -0.228,
+    0.879
+   ]
+  },
+  {
+   "id": "kb48",
+   "text": "Transfer files between laptops with the sharing app.",
+   "embedding": [
+    0.258,
+    -0.279,
+    0.506,
+    0.026,
+    0.061,
+    0.294,
+    -0.24,
+    1.076
+   ]
+  }
+ ]
+}
